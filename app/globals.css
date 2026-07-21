@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7faf7;
+  --foreground: #101828;
+  --muted: #64748b;
+  --border: #e2e8f0;
+
+  /* Brand green — sampled from the TYREPLUS mark */
+  --brand-50: #eafaf1;
+  --brand-100: #d0f3dc;
+  --brand-200: #a0e6ba;
+  --brand-300: #6ad696;
+  --brand-400: #34c073;
+  --brand-500: #0aa855;
+  --brand-600: #078a45;
+  --brand-700: #056c37;
+  --brand-800: #04532a;
+  --brand-900: #033b1e;
+  --brand-950: #012512;
+
+  /* Gold/yellow accent — sampled from the TYREPLUS mark */
+  --gold-50: #fffdf0;
+  --gold-100: #fff6b8;
+  --gold-200: #ffe766;
+  --gold-300: #ffdb1f;
+  --gold-400: #f5cc00;
+  --gold-500: #d1ad00;
+  --gold-600: #a68900;
+  --gold-700: #7d6700;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-950: var(--brand-950);
+
+  --color-gold-50: var(--gold-50);
+  --color-gold-100: var(--gold-100);
+  --color-gold-200: var(--gold-200);
+  --color-gold-300: var(--gold-300);
+  --color-gold-400: var(--gold-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-600: var(--gold-600);
+  --color-gold-700: var(--gold-700);
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Sukhumvit Set", "IBM Plex Sans Thai", "Noto Sans Thai", "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--brand-700);
+  color: #fff;
+}
